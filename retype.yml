@@ -1,0 +1,21 @@
+input: ./docs
+output: .retype
+url: docs.railmatebd.com
+
+branding:
+  title: RailMate Docs
+  label: Guide
+  logo: ./static/logo.png
+
+favicon: ./static/favicon.png
+
+links:
+  - text: Get the app
+    link: https://play.google.com/store/apps/details?id=com.railmate.bd
+    icon: download
+  - text: Website
+    link: https://railmatebd.com
+    icon: globe
+
+footer:
+  copyright: "RailMate is an independent app. Not affiliated with Bangladesh Railway or DMTCL."

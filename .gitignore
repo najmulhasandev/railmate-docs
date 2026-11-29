@@ -1,0 +1,5 @@
+node_modules/
+.retype/
+retype.manifest
+.vercel/
+.DS_Store
